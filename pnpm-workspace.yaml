@@ -48,5 +48,5 @@ catalogs:
     vitest: ^4.1.4
     vitest-browser-vue: ^2.1.0
   types:
-    '@types/node': ^25.6.0
+    '@types/node': ^26.6.12
     '@types/pg': ^8.20.0
